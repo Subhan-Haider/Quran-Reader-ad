@@ -80,6 +80,17 @@ app/src/main/java/
 
 ---
 
+## Keystore Details
+
+| Parameter | Value |
+|---|---|
+| **Keystore File** | `new-upload-key.jks` |
+| **Key Alias** | `upload` |
+| **Store Password** | `Subhanapps2026` |
+| **Key Password** | `Subhanapps2026` |
+
+---
+
 ## Getting Started
 
 ```bash
@@ -99,4 +110,4 @@ Min SDK: 24 · Target SDK: 36
 ---
 
 ## License
-Proprietary — All rights reserved.
+Proprietary  All rights reserved.
