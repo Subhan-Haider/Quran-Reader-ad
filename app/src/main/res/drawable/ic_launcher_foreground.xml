@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Gradients Definitions -->
+    <aapt:attr name="android:fillColor">
+        <gradient
+            android:startX="20"
+            android:startY="11"
+            android:endX="88"
+            android:endY="108"
+            android:type="linear">
+            <item android:offset="0.0" android:color="#FBBF24" /> <!-- Gold Amber 300 -->
+            <item android:offset="0.5" android:color="#F59E0B" /> <!-- Gold Amber 500 -->
+            <item android:offset="1.0" android:color="#D97706" /> <!-- Gold Amber 700 -->
+        </gradient>
+    </aapt:attr>
+
+    <!-- 1. Outer Elegant Arch Border (Thin Gold Line) -->
+    <path
+        android:pathData="M 20,108 L 20,50 C 20,33 37,25 54,11 C 71,25 88,50 88,50 L 88,108"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="20"
+                android:startY="11"
+                android:endX="88"
+                android:endY="108"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FBBF24" />
+                <item android:offset="1.0" android:color="#B45309" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 2. Inside Arch Background (Deep Emerald Gradient) -->
+    <path
+        android:pathData="M 22,108 L 22,50 C 22,35 38,27 54,13 C 70,27 86,35 86,50 L 86,108 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="22"
+                android:startY="13"
+                android:endX="86"
+                android:endY="108"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#0B4B2D" /> <!-- Emerald Green -->
+                <item android:offset="1.0" android:color="#041E12" /> <!-- Deep Forest Dark Green -->
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 3. Inner Elegant Arch Border (Thicker Gold Line) -->
+    <path
+        android:pathData="M 24,108 L 24,51 C 24,37 39,29 54,15 C 69,29 84,37 84,51 L 84,108"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="24"
+                android:startY="15"
+                android:endX="84"
+                android:endY="108"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FDE047" /> <!-- Yellow 300 -->
+                <item android:offset="0.5" android:color="#F59E0B" /> <!-- Amber 500 -->
+                <item android:offset="1.0" android:color="#92400E" /> <!-- Amber 800 -->
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 4. Mosque Silhouette at the bottom (Very Deep Forest Green) -->
+    <path
+        android:pathData="M 24,108 L 24,88 L 27,88 L 27,72 L 29,64 L 31,72 L 31,88 C 31,88 33,80 38,80 C 43,80 45,88 45,88 C 45,88 47,72 54,72 C 61,72 63,88 63,88 C 63,88 65,80 70,80 C 75,80 77,88 77,88 L 77,72 L 79,64 L 81,72 L 81,88 L 84,88 L 84,108 Z"
+        android:fillColor="#02110A" />
+
+    <!-- 5. Smiling Crescent Moon (Gold) -->
+    <path
+        android:pathData="M 44,22 C 44,29 50,34 54,34 C 58,34 64,29 64,22 C 61,26 57,27 54,27 C 51,27 47,26 44,22 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="44"
+                android:startY="22"
+                android:endX="64"
+                android:endY="34"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FDE047" />
+                <item android:offset="1.0" android:color="#D97706" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 6. Sparkling Star above Crescent (Gold) -->
+    <path
+        android:pathData="M 54,14 L 54.5,17.5 L 58,18 L 54.5,18.5 L 54,22 L 53.5,18.5 L 50,18 L 53.5,17.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="50"
+                android:startY="14"
+                android:endX="58"
+                android:endY="22"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFFDF0" />
+                <item android:offset="1.0" android:color="#F59E0B" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 7. Rehal Crossed Book Stand (Gold Gradient) -->
+    <!-- Leg 1 (Left to Right) -->
+    <path
+        android:pathData="M 38,68 L 68,82 C 69,82.5 70,82 70.5,81 L 73,76 C 73.5,75 73,74 72,73 L 42,59 C 41,58 40,58.5 39.5,59.5 L 37,64 C 36.5,65 37,66 38,68 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="37"
+                android:startY="59"
+                android:endX="73"
+                android:endY="82"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FBBF24" />
+                <item android:offset="1.0" android:color="#78350F" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Leg 2 (Right to Left) -->
+    <path
+        android:pathData="M 70,68 L 40,82 C 39,82.5 38,82 37.5,81 L 35,76 C 34.5,75 35,74 36,73 L 66,59 C 67,58 68,58.5 68.5,59.5 L 71,64 C 71.5,65 71,66 70,68 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="35"
+                android:startY="59"
+                android:endX="71"
+                android:endY="82"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FDE047" />
+                <item android:offset="1.0" android:color="#92400E" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 8. Quran Book Cover (Gold Gradient Backing) -->
+    <path
+        android:pathData="M 54,72 C 45,65 35,65 28,70 V 47 C 35,42 45,42 54,48 C 63,42 73,42 80,47 V 70 C 73,65 63,65 54,72 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="28"
+                android:startY="42"
+                android:endX="80"
+                android:endY="72"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FBBF24" />
+                <item android:offset="0.5" android:color="#D97706" />
+                <item android:offset="1.0" android:color="#78350F" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 9. Left Page (Cream/Ivory Gradient) -->
+    <path
+        android:pathData="M 53.5,70 C 45,66 36,66 30,68.5 V 49 C 36,46 45,46 53.5,50 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="30"
+                android:startY="49"
+                android:endX="53.5"
+                android:endY="70"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFFDF0" />
+                <item android:offset="1.0" android:color="#EFE9D5" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 10. Right Page (Cream/Ivory Gradient) -->
+    <path
+        android:pathData="M 54.5,70 C 63,66 72,66 78,68.5 V 49 C 72,46 63,46 54.5,50 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="54.5"
+                android:startY="49"
+                android:endX="78"
+                android:endY="70"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFFDF0" />
+                <item android:offset="1.0" android:color="#F5F1E5" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 11. Page Layout Lines (Very Thin Gold/Amber) -->
+    <path
+        android:pathData="M 33,51 H 51 M 33,67 H 51"
+        android:strokeColor="#D97706"
+        android:strokeWidth="0.4" />
+    <path
+        android:pathData="M 57,51 H 75 M 57,67 H 75"
+        android:strokeColor="#D97706"
+        android:strokeWidth="0.4" />
+
+    <!-- 12. Elegant Flowing Arabic Calligraphy on Left Page (Deep Forest Green) -->
+    <path
+        android:pathData="M 35,53 V 61 C 35,62 36,63 38,62"
+        android:strokeColor="#0B4B2D"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M 38,59 C 40,57 43,57 44,59 C 45,61 43,62 40,62 Z"
+        android:fillColor="#0B4B2D" />
+    <!-- Qaf Dots -->
+    <path
+        android:pathData="M 39,55 A 0.6,0.6 0 1,1 39.1,55 M 42,55 A 0.6,0.6 0 1,1 42.1,55"
+        android:fillColor="#D97706" />
+    <!-- Fatha flourish -->
+    <path
+        android:pathData="M 45,53 L 48,51"
+        android:strokeColor="#D97706"
+        android:strokeWidth="0.8" />
+
+    <!-- 13. Elegant Flowing Arabic Calligraphy on Right Page (Deep Forest Green) -->
+    <path
+        android:pathData="M 58,53 V 61"
+        android:strokeColor="#0B4B2D"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M 61,57 C 61,63 66,63 66,57"
+        android:strokeColor="#0B4B2D"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round" />
+    <!-- Noon Dot -->
+    <path
+        android:pathData="M 63.5,56 A 0.6,0.6 0 1,1 63.6,56"
+        android:fillColor="#D97706" />
+    <!-- Madda Wave over Alif -->
+    <path
+        android:pathData="M 56,51 C 58,50 60,52 61,51"
+        android:strokeColor="#0B4B2D"
+        android:strokeWidth="0.8"
+        android:strokeLineCap="round" />
+
+    <!-- 14. Hanging Gold Bookmark Ribbon -->
+    <path
+        android:pathData="M 53.5,50 H 54.5 V 74 L 54,72 L 53.5,74 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="53"
+                android:startY="50"
+                android:endX="55"
+                android:endY="74"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FDE047" />
+                <item android:offset="1.0" android:color="#D97706" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 15. Premium Gold Geometric Rosette / Mandala at Bottom Center -->
+    <!-- Inner Solid Circle -->
+    <path
+        android:pathData="M 54,94 A 1.5,1.5 0 1,1 53.9,94"
+        android:fillColor="#FBBF24" />
+    <!-- 8-Pointed Star Outlines -->
+    <path
+        android:pathData="M 54,84 L 57,89 L 62,89 L 59,94 L 62,99 L 57,99 L 54,104 L 51,99 L 46,99 L 49,94 L 46,89 L 51,89 Z"
+        android:strokeWidth="1.0"
+        android:strokeLineJoin="miter">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="46"
+                android:startY="84"
+                android:endX="62"
+                android:endY="104"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FDE047" />
+                <item android:offset="1.0" android:color="#D97706" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Rotated Inner 8-Pointed Star Outline -->
+    <path
+        android:pathData="M 54,86 L 56,91 L 61,91 L 58,94 L 61,97 L 56,97 L 54,102 L 52,97 L 47,97 L 50,94 L 47,91 L 52,91 Z"
+        android:strokeWidth="0.6"
+        android:strokeLineJoin="miter">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="47"
+                android:startY="86"
+                android:endX="61"
+                android:endY="102"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFFDF0" />
+                <item android:offset="1.0" android:color="#F59E0B" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+</vector>

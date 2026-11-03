@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "988478778185",
+    "project_id": "playstore-2026",
+    "storage_bucket": "playstore-2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:988478778185:android:2eb13f2310029b309f8898",
+        "android_client_info": {
+          "package_name": "tech.subhan.quranreader"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "988478778185-mvkf86i4e341n9gc2aodidn611a0c1o7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCxYuSpld-suRMAQ9rJPFvZ3o3jbwc_NlQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "988478778185-mvkf86i4e341n9gc2aodidn611a0c1o7.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
